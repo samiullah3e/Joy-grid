@@ -1,7 +1,7 @@
 JOYGRID ARCADE
 ==============
 
-This is a static HTML/CSS/JavaScript game directory built with Python. It has no package installation or server-side dependencies.
+This is a static HTML/CSS/JavaScript browser game guide directory built with Python. It has no package installation or server-side dependencies. Original cover illustrations live in assets/covers/ and are copied into site/ during the build.
 
 Run it in VS Code
 -----------------
@@ -11,10 +11,10 @@ Run it in VS Code
 4. Start a local server: python -m http.server 8000 --directory site
 5. Open http://localhost:8000 in your browser.
 
-Change the brand and site description in games.json. Before publishing, replace https://example.com with your real HTTPS domain. The build creates the homepage, category pages, game detail pages, sitemap.xml, and robots.txt in site/.
+Change the brand and site description in games.json. The build creates the homepage, category pages, game guide pages, sitemap.xml, and robots.txt in site/. The GitHub Pages workflow sets the correct site URL automatically during deployment.
 
 Add a game
 ----------
-Edit a game entry in games.json. Set a unique slug, title, category, description, controls, colors, and an embed URL that you own or are allowed to use. The current game entries do not have embed URLs, so their pages say Coming soon until an approved game embed is configured.
+Edit a game entry in games.json. Set a unique slug, title, category, description, controls, colors, and a cover image. To embed a game, use an embed URL that you own or are allowed to use. Current entries have no game embeds; their pages clearly show guide-only status and do not pretend the game is playable.
 
 The site includes no analytics, advertising, paid APIs, or external font downloads.
